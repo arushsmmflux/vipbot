@@ -17,18 +17,18 @@ from telegram.ext import (
 #              EDIT EVERYTHING HERE
 # ==========================================
 
-BOT_TOKEN = "YOUR_BOT_TOKEN"
+BOT_TOKEN = "9198686892:AAGK8zXQK-7PFSILvh8gEFQxbwSGbjIxaag"
 
-START_IMAGE = "https://example.com/start.jpg"
-START_CAPTION = "Welcome! Choose your demo pack below."
+START_IMAGE = "https://ibb.co/hRGFrQ71"
+START_CAPTION = "𝙅𝙄𝙎 𝙋𝙇𝘼𝙉 𝙆𝘼 𝘿𝙀𝙈𝙊 𝘿𝙀𝙆𝙃𝙉𝘼 𝙃𝘼𝙄 𝙑𝙊 𝙎𝙀𝙇𝙀𝘾𝙏 𝙆𝘼𝙍𝙊 ❤️👇"
 
 # Add or remove packs as required.
 # Each pack can have multiple demo URLs.
 
 PACKS = [
     {
-        "name": "Premium Pack 1",
-        "price": 99,
+        "name": "𝗜𝗡𝗦𝗧𝗚𝗥𝗔𝗠 𝗠𝗠𝗦 𝗔𝗟𝗟 😍🔥",
+        "price": 50,
         "demos": [
             "https://example.com/demo1.mp4",
             "https://example.com/demo2.mp4"
